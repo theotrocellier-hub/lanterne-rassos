@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25T20:04:45Z",
+ "updated": "2026-11-28T20:03:45Z",
  "source": "rasso.paris",
  "events": [
   {
@@ -417,6 +417,24 @@
    "via": "web",
    "src": "sortiraparis.com",
    "link": "https://www.sortiraparis.com/en/what-to-visit-in-paris/walks/articles/325177-maisons-laffitte-78-a-free-gathering-of-classic-cars-once-a-month",
+   "confirmed": false
+  },
+  {
+   "id": "vincennes-anciennes-2027-01-03",
+   "title": "Rassemblement Vincennes en Anciennes",
+   "kind": "rasso",
+   "date": "2027-01-03",
+   "start": "09:00",
+   "end": "12:30",
+   "place": "Esplanade Saint-Louis, château de Vincennes",
+   "address": "Esplanade Saint-Louis, Château de Vincennes, 75012 Paris",
+   "lat": 48.8429,
+   "lng": 2.4352,
+   "desc": "Rendez-vous mensuel des voitures anciennes, en général le 1er dimanche du mois au matin (la date peut glisser). Gratuit pour les visiteurs. Date de janvier déduite de la règle, à confirmer sur le site du club.",
+   "seen": "2026-11-28",
+   "via": "web",
+   "src": "carsandfriends.fr",
+   "link": "https://carsandfriends.fr/rassemblements/rassemblement-vincennes-en-anciennes/",
    "confirmed": false
   },
   {
