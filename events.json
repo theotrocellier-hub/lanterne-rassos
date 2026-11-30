@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:03:45Z",
+ "updated": "2026-11-30T02:10:09Z",
  "source": "rasso.paris",
  "events": [
   {
@@ -452,6 +452,22 @@
    "src": "carsandfriends.fr",
    "link": "https://carsandfriends.fr/rassemblements/triel-auto-retro-rassemblement/",
    "confirmed": false
+  },
+  {
+   "id": "traversee-paris-hivernale-2027-01-10",
+   "title": "Traversée de Paris hivernale 2027",
+   "kind": "balade",
+   "date": "2027-01-10",
+   "place": "Esplanade sud du château de Vincennes",
+   "address": "Avenue de Paris, 94300 Vincennes",
+   "lat": 48.8429,
+   "lng": 2.4352,
+   "desc": "Grande balade de véhicules d'époque organisée par Vincennes en Anciennes : départs tôt le matin depuis Vincennes, boucle d'environ 40 km dans Paris. Arriver avant 8 h pour voir le départ.",
+   "seen": "2026-11-30",
+   "via": "web",
+   "src": "carsandfriends.fr",
+   "link": "https://carsandfriends.fr/rassemblements/traversee-de-paris-hivernale/",
+   "confirmed": true
   }
  ],
  "recurring": [
