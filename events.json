@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:04:23Z",
+ "updated": "2026-12-17T19:12:08Z",
  "source": "rasso.paris",
  "events": [
   {
@@ -272,12 +272,12 @@
    "date": "2026-12-05",
    "start": "20:00",
    "place": "Lieu non communiqué · static privé sur sélection",
-   "desc": "Soirée static privée sur sélection de véhicules, sono autorisée, places limitées. Par NLE Crew avec Gwadacaps, Vandom IDF, NSNR Family, Midnight Motion, North Slow Club, Flow Performance et Night Shadow. Photo Polaroid sur place (1 photo 3 €, 2 photos 5 €).",
+   "desc": "Soirée static privée sur sélection de véhicules, sono autorisée, places limitées. Par NLE Crew avec Gwadacaps, Vandom IDF, NSNR Family, Midnight Motion, North Slow Club, Flow Performance et Night Shadow. Photo Polaroid sur place (1 photo 3 €, 2 photos 5 €). L'événement a bien eu lieu : NLE a publié ses remerciements le 12/12.",
    "seen": "2026-12-01",
    "via": "post",
    "src": "@newlastera",
    "link": "https://www.instagram.com/p/Df5LGwbAlzf/",
-   "confirmed": false
+   "confirmed": true
   },
   {
    "id": "telethon-meriel-2026-12-05",
@@ -703,12 +703,26 @@
    "kind": "meet",
    "date": "2026-12-19",
    "place": "Lieu et heure à venir · annoncés par @forza_paris_",
-   "desc": "Rassemblement spécial Noël organisé par Forza Paris et Vatos Street. Lieu et horaire pas encore communiqués.",
+   "desc": "Rassemblement spécial Noël organisé par Forza Paris et Vatos Street. Lieu et horaire pas encore communiqués. Attention : la publication d'annonce a été retirée d'Instagram (constaté le 17/12) et aucune story n'en parle : événement incertain, peut-être annulé.",
    "seen": "2026-11-17",
    "via": "post",
    "src": "@forza_paris_",
-   "link": "https://www.instagram.com/p/Df2SX1-BLLM/",
+   "link": "https://www.instagram.com/forza_paris_/",
    "confirmed": false
+  },
+  {
+   "id": "cjn-convoi-noel-rosny-2026-12-19",
+   "title": "Convoi de Noël · #CJN × Eull Crew",
+   "kind": "balade",
+   "date": "2026-12-19",
+   "start": "21:30",
+   "place": "Départ : Intermarché de Villeneuve-le-Roi (94) · destination Rosny",
+   "desc": "Convoi « édition spéciale Noël » de C'est Juste Nous (#CJN) pour rejoindre le rassemblement d'Eull Crew à Rosny. Rendez-vous à 21 h 30, départ à 22 h. Toutes marques bienvenues. Concours : un Stage 1 avec JBR Perf et un shooting de 20 photos à gagner. Pas de dépassement, pas de prise de risque.",
+   "seen": "2026-12-16",
+   "via": "post",
+   "src": "@cestjustenouss",
+   "link": "https://www.instagram.com/p/DhAuZv6IOtR/",
+   "confirmed": true
   },
   {
    "id": "retroviseurs-noiseens-2026-12-19",
@@ -947,16 +961,36 @@
    "title": "Traversée de Paris hivernale 2027",
    "kind": "balade",
    "date": "2027-01-10",
+   "start": "07:30",
+   "end": "13:00",
    "place": "Esplanade sud du château de Vincennes",
    "address": "Avenue de Paris, 94300 Vincennes",
    "lat": 48.8429,
    "lng": 2.4352,
-   "desc": "Grande balade de véhicules d'époque organisée par Vincennes en Anciennes : départs tôt le matin depuis Vincennes, boucle d'environ 40 km dans Paris. Arriver avant 8 h pour voir le départ.",
+   "desc": "27e édition de la grande balade de véhicules d'époque de Vincennes en Anciennes, sur le thème des poètes : environ 700 véhicules sur 41 km, du château de Vincennes à la place Vauban (Étoile vers 9 h 30, Vauban vers 10 h). Arriver avant 8 h pour voir le départ.",
    "seen": "2026-11-30",
    "via": "web",
    "src": "carsandfriends.fr",
    "link": "https://carsandfriends.fr/rassemblements/traversee-de-paris-hivernale/",
    "confirmed": true
+  },
+  {
+   "id": "quelli-auteuil-2027-01-17",
+   "title": "Quelli di Auteuil · meet-up de janvier",
+   "kind": "rasso",
+   "date": "2027-01-17",
+   "start": "10:30",
+   "end": "13:00",
+   "place": "Butte Mortemart",
+   "address": "Hippodrome d'Auteuil, 75016 Paris",
+   "lat": 48.8536,
+   "lng": 2.2562,
+   "desc": "Le post du 13/12 annonce le prochain meet-up en janvier, sans date. Le rendez-vous a lieu le 3e dimanche du mois (bio du compte) : date déduite de la règle. Voitures anciennes, youngtimers, instant classics, supercars et GT. Accès par la route d'Auteuil aux Lacs (côté porte d'Auteuil).",
+   "seen": "2026-12-13",
+   "via": "post",
+   "src": "@quellidiauteuil",
+   "link": "https://www.instagram.com/p/Dg5gbRyjT_j/",
+   "confirmed": false
   }
  ],
  "recurring": [
