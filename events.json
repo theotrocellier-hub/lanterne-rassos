@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:12:08Z",
+ "updated": "2026-12-18T19:13:22Z",
  "source": "rasso.paris",
  "events": [
   {
@@ -703,7 +703,7 @@
    "kind": "meet",
    "date": "2026-12-19",
    "place": "Lieu et heure à venir · annoncés par @forza_paris_",
-   "desc": "Rassemblement spécial Noël organisé par Forza Paris et Vatos Street. Lieu et horaire pas encore communiqués. Attention : la publication d'annonce a été retirée d'Instagram (constaté le 17/12) et aucune story n'en parle : événement incertain, peut-être annulé.",
+   "desc": "Rassemblement spécial Noël organisé par Forza Paris et Vatos Street. Lieu et horaire pas encore communiqués. Attention : la publication d'annonce a été retirée d'Instagram (constaté le 17/12) et aucune story ni publication de Forza Paris ou de Vatos Street n'en parle (vérifié le 18/12) : événement incertain, peut-être annulé.",
    "seen": "2026-11-17",
    "via": "post",
    "src": "@forza_paris_",
@@ -722,6 +722,22 @@
    "via": "post",
    "src": "@cestjustenouss",
    "link": "https://www.instagram.com/p/DhAuZv6IOtR/",
+   "confirmed": true
+  },
+  {
+   "id": "eull-papa-noel-rosny2-2026-12-19",
+   "title": "Eull Papa Noël · rassemblement spécial Noël à Rosny 2",
+   "kind": "rasso",
+   "date": "2026-12-19",
+   "place": "Rosny 2, Allée 31",
+   "address": "Avenue du Général de Gaulle, 93110 Rosny-sous-Bois",
+   "lat": 48.8853,
+   "lng": 2.4739,
+   "desc": "Rassemblement de voitures spécial Noël d'Eull Crew. Le Père Noël sera présent (photos avec lui, distribution de cadeaux). Action solidaire : cadeaux, peluches et jeux pour enfants à déposer au pied du sapin ou auprès du staff à l'Allée 31. Food truck Island Drive sur place avec sa « roue magique de Noël ». Heure non indiquée sur les affiches ; le convoi #CJN part de Villeneuve-le-Roi à 22 h pour le rejoindre.",
+   "seen": "2026-12-18",
+   "via": "story",
+   "src": "@eull_crew",
+   "link": "https://www.instagram.com/eull_crew/",
    "confirmed": true
   },
   {
@@ -745,9 +761,9 @@
    "kind": "rasso",
    "date": "2026-12-20",
    "place": "Saint-Thibault-des-Vignes (77)",
-   "desc": "Club Auto Passion : anciennes, youngtimers, prestige et américaines, tous les 3e dimanches du mois. Heure et lieu exact non précisés : vérifie sur leur page Facebook « Les vieilles soupapes 77 ».",
+   "desc": "Club Auto Passion : anciennes, youngtimers, prestige et américaines, tous les 3e dimanches du mois. Affiche relayée à nouveau par @rasso.paris le 18/12 dans le programme du week-end, mais sans date écrite. Heure et lieu exact non précisés : vérifie sur leur page Facebook « Les vieilles soupapes 77 ».",
    "confirmed": false,
-   "seen": "2026-11-10",
+   "seen": "2026-12-18",
    "via": "story",
    "src": "@rasso.paris",
    "link": "https://www.instagram.com/rasso.paris/"
@@ -778,9 +794,9 @@
    "start": "09:30",
    "end": "12:00",
    "place": "Base de loisirs de Seine École, Saint-Fargeau-Ponthierry (77)",
-   "desc": "Véhicules de collection ou de prestige, entrée libre et ouvert à tous, tous les 3e dimanches du mois. Décembre n'est pas cité sur l'affiche : à vérifier.",
+   "desc": "Véhicules de collection ou de prestige, entrée libre et ouvert à tous, tous les 3e dimanches du mois. Affiche relayée à nouveau par @rasso.paris le 18/12 dans le programme du week-end, mais sans date écrite : date déduite de la règle.",
    "confirmed": false,
-   "seen": "2026-11-10",
+   "seen": "2026-12-18",
    "via": "story",
    "src": "@rasso.paris",
    "link": "https://www.instagram.com/rasso.paris/"
@@ -793,7 +809,8 @@
    "start": "09:30",
    "end": "13:00",
    "place": "Parking Brico Dépôt, Pontault-Combault (77)",
-   "desc": "Rassemblement mensuel de Mustang Passion France, le 3e dimanche du mois : arrivée 9 h 30, départ 13 h. Date déduite de la règle.",
+   "address": "ZAC du Pontillault, rue de Strasbourg, 77340 Pontault-Combault",
+   "desc": "Rassemblement mensuel de Mustang Passion France, le 3e dimanche du mois : arrivée 9 h 30, départ 13 h selon retrocalage. @rasso.paris a relayé le 18/12 une ancienne affiche du club (édition du 22 mars : 10 h-12 h, ouvert à tous, café offert) : horaires à vérifier. Date déduite de la règle.",
    "seen": "2026-12-04",
    "via": "web",
    "src": "retrocalage.com",
@@ -823,26 +840,42 @@
    "start": "09:00",
    "end": "12:00",
    "place": "Esplanade du 18 juin 1940, devant l'espace Jean-Marie Poirier (parking Effia), Sucy-en-Brie (94)",
-   "desc": "Rassemblement mensuel du Sucy Classic Club, le 3e dimanche du mois (sauf septembre). Date déduite de la règle.",
-   "seen": "2026-12-04",
-   "via": "web",
-   "src": "retrocalage.com",
-   "link": "https://retrocalage.com/region-ile-de-france/evenements?mode=list&q=E65",
-   "confirmed": false
+   "address": "Esplanade du 18 juin 1940, 94370 Sucy-en-Brie",
+   "desc": "Grand rassemblement de véhicules de plus de 25 ans, ouvert à toutes marques et tous types. Confirmé par l'affiche « Dimanche 20 décembre 2026, 9 h-12 h » relayée par @rasso.paris le 18/12.",
+   "seen": "2026-12-18",
+   "via": "story",
+   "src": "@rasso.paris",
+   "link": "https://www.instagram.com/rasso.paris/",
+   "confirmed": true
   },
   {
    "id": "garenne-colombes-2026-12-20",
    "title": "Rassemblement de La Garenne-Colombes",
    "kind": "rasso",
    "date": "2026-12-20",
-   "start": "09:00",
+   "start": "09:30",
    "end": "13:00",
    "place": "Place de la Liberté, sous la halle couverte, La Garenne-Colombes (92)",
-   "desc": "Rassemblement mensuel de véhicules anciens du VACP92, le 3e dimanche du mois. L'affiche de novembre indiquait la place du Marché de 9 h 30 à 13 h 30 : lieu et horaire à vérifier. Date déduite de la règle.",
-   "seen": "2026-12-04",
-   "via": "web",
-   "src": "retrocalage.com",
-   "link": "https://retrocalage.com/region-ile-de-france/evenements?mode=list&q=E259",
+   "desc": "Rassemblement mensuel de véhicules anciens du VACP92. Date et heure confirmées par l'affiche de Noël « Rdv dimanche 20 décembre, 9 h 30, La Garenne-Colombes » relayée par @rasso.paris le 18/12. Lieu exact non écrit sur l'affiche (place du Marché en novembre, place de la Liberté selon retrocalage) ; heure de fin non indiquée.",
+   "seen": "2026-12-18",
+   "via": "story",
+   "src": "@rasso.paris",
+   "link": "https://www.instagram.com/rasso.paris/",
+   "confirmed": true
+  },
+  {
+   "id": "rdv-reine-rambouillet-2026-12-20",
+   "title": "Le Rendez-vous de la Reine · 211e rassemblement",
+   "kind": "rasso",
+   "date": "2026-12-20",
+   "start": "09:00",
+   "end": "12:00",
+   "place": "Parking du Leclerc, Rambouillet (78)",
+   "desc": "211e rassemblement de voitures et motos de plus de 30 ans, entrée gratuite. L'affiche ne donne pas de date : elle a été relayée par @rasso.paris le 18/12 avec le programme du dimanche 20 décembre. Date à confirmer.",
+   "seen": "2026-12-18",
+   "via": "story",
+   "src": "@rasso.paris",
+   "link": "https://www.instagram.com/rasso.paris/",
    "confirmed": false
   },
   {
@@ -873,6 +906,19 @@
    "via": "story",
    "src": "@rasso.paris",
    "link": "https://www.instagram.com/rasso.paris/",
+   "confirmed": false
+  },
+  {
+   "id": "christmas-tour-idf-2026-12-27",
+   "title": "Christmas Tour Île-de-France · Night Shadow × NLE × Midnight Mob",
+   "kind": "balade",
+   "date": "2026-12-27",
+   "place": "Île-de-France · lieu et heure à venir",
+   "desc": "Événement de Noël co-organisé par Night Shadow Propagande, New Last Era (NLE Crew) et Midnight Mob. L'affiche montre un convoi. Les organisateurs annoncent « Rdv le 27/12/26 » et promettent tous les détails (lieu, heure, déroulé) plus tard.",
+   "seen": "2026-12-18",
+   "via": "post",
+   "src": "@midnigt.mob",
+   "link": "https://www.instagram.com/p/DhFmrwINyUi/",
    "confirmed": false
   },
   {
@@ -985,12 +1031,12 @@
    "address": "Hippodrome d'Auteuil, 75016 Paris",
    "lat": 48.8536,
    "lng": 2.2562,
-   "desc": "Le post du 13/12 annonce le prochain meet-up en janvier, sans date. Le rendez-vous a lieu le 3e dimanche du mois (bio du compte) : date déduite de la règle. Voitures anciennes, youngtimers, instant classics, supercars et GT. Accès par la route d'Auteuil aux Lacs (côté porte d'Auteuil).",
-   "seen": "2026-12-13",
+   "desc": "Date confirmée par le « save the date » publié par l'organisateur le 18/12 : dimanche 17 janvier, 10 h 30-13 h à l'hippodrome d'Auteuil. Voitures anciennes, youngtimers et instant classics. Accès par la route d'Auteuil aux Lacs (côté porte d'Auteuil).",
+   "seen": "2026-12-18",
    "via": "post",
    "src": "@quellidiauteuil",
-   "link": "https://www.instagram.com/p/Dg5gbRyjT_j/",
-   "confirmed": false
+   "link": "https://www.instagram.com/p/DhGKnj6hjrQ/",
+   "confirmed": true
   }
  ],
  "recurring": [
