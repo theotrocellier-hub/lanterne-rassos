@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:00:32Z",
+ "updated": "2026-12-20T19:05:32Z",
  "source": "rasso.paris",
  "events": [
   {
@@ -1051,6 +1051,22 @@
    "via": "post",
    "src": "@quellidiauteuil",
    "link": "https://www.instagram.com/p/DhGKnj6hjrQ/",
+   "confirmed": true
+  },
+  {
+   "id": "pop-art-car-defile-renault-2027-01-31",
+   "title": "Pop Art Car 2.0 · Le Défilé Renault (dernier jour)",
+   "kind": "expo",
+   "date": "2027-01-31",
+   "start": "10:00",
+   "end": "22:00",
+   "place": "Le Défilé Renault, Champs-Élysées",
+   "address": "53 avenue des Champs-Élysées, 75008 Paris",
+   "desc": "Exposition gratuite sur réservation (ledefile.renault.com) : œuvres historiques, créations numériques et voitures pensées comme des œuvres d'art, dont la première mondiale du Renault 8 Gordini Concept. Ouverte tous les jours de 10 h à 22 h jusqu'au 31 janvier 2027 : la date affichée est le dernier jour.",
+   "seen": "2026-12-20",
+   "via": "web",
+   "src": "paris.fr",
+   "link": "https://www.paris.fr/evenements/pop-art-car-2-0-le-defile-renault-124977",
    "confirmed": true
   }
  ],
