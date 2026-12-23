@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:55:04Z",
+ "updated": "2026-12-23T21:52:00Z",
  "source": "rasso.paris",
  "events": [
   {
@@ -1088,8 +1088,8 @@
    "end": "12:30",
    "place": "Parking Foch, Triel-sur-Seine",
    "address": "Parking Foch, quai Auguste Roy, 78510 Triel-sur-Seine",
-   "desc": "Rassemblement mensuel d'autos et motos de plus de 30 ans sur les quais, café offert, entrée libre. Le 1er dimanche du mois : date déduite de la règle, à confirmer.",
-   "seen": "2026-11-24",
+   "desc": "Rassemblement mensuel d'autos et motos de plus de 30 ans sur les quais, café offert, entrée libre, le 1er dimanche du mois. L'agenda carsandfriends annonce le prochain le 3 janvier 2027, toujours « à confirmer ».",
+   "seen": "2026-12-23",
    "via": "web",
    "src": "carsandfriends.fr",
    "link": "https://carsandfriends.fr/rassemblements/triel-auto-retro-rassemblement/",
@@ -1711,6 +1711,22 @@
    "src": "retrocalage.com",
    "link": "https://retrocalage.com/region-ile-de-france/evenements?mode=list&q=E96",
    "confirmed": false
+  },
+  {
+   "id": "retromobile-2027-02-03",
+   "title": "Rétromobile 2027 · salon des voitures de collection",
+   "kind": "expo",
+   "date": "2027-02-03",
+   "place": "Paris Expo Porte de Versailles",
+   "address": "1 place de la Porte de Versailles, 75015 Paris",
+   "lat": 48.832,
+   "lng": 2.287,
+   "desc": "48e édition du grand salon des voitures de collection, du mercredi 3 au dimanche 7 février 2027 (soirée d'avant-première le mardi 2 février). La date affichée est le premier jour. Horaires et billetterie sur retromobile.com.",
+   "seen": "2026-12-23",
+   "via": "web",
+   "src": "carsandfriends.fr",
+   "link": "https://carsandfriends.fr/rassemblements/retromobile-paris/",
+   "confirmed": true
   }
  ],
  "recurring": [
